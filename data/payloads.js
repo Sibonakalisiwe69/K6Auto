@@ -13,8 +13,10 @@ export const PAYLOADS = {
     },
 
     update: {
-      message: "Recomend 100%",
-      rating: 5
+     "title": "Great",
+     "content": "Recomend 100%",
+     "rating": 5
+
     },
   },
 };
