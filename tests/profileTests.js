@@ -1,7 +1,8 @@
 import { sleep } from 'k6';
 import { TEST_CONFIG } from '../config/constants.js';
 import { loginRequest } from '../requests/authRequest.js';
-import { getProfile } from '../requests/profileRequests.js';
+//import { getProfile } from '../requests/profileRequests.js';
+import { getProfile } from '../requests/profileRequest.js';
 import { validateLoginResponse } from '../checks/authChecks.js';
 import { PAYLOADS } from '../data/payloads.js';
 

@@ -5,4 +5,8 @@ import { HEADERS } from '../config/constants.js';
 export function getProfile(token) {
     const headers = token ? { ...HEADERS.json, Authorization: `Bearer ${token}` } : HEADERS.json;
     return http.get(URLS.profile, { headers });
+
+    
 }
+
+

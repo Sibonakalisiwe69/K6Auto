@@ -7,3 +7,11 @@ export function loginRequest(payload){
 
     return http.post(url,body);
 }
+
+export function getAuthToken(payload) {
+    const response = loginRequest(payload);
+    const body = response.json();
+
+    return body?.data?.token ?? body?.token ?? body?.result?.token;
+}
+
