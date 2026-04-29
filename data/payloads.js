@@ -13,8 +13,8 @@ export const PAYLOADS = {
     },
 
     update: {
-      message: "Updated testimonial via k6",
-      rating: 4
+      message: "Recomend 100%",
+      rating: 5
     },
   },
 };
