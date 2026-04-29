@@ -15,7 +15,7 @@ function extractTestimonialId(body) {
     return undefined;
   }
 
-  const candidateKeys = [
+  const candidateKeys = [ 
     "id",
     "_id",
     "Id",
